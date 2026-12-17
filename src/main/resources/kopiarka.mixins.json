@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.kopiarka.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["HopperMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
